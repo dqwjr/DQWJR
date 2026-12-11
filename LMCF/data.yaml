@@ -1,0 +1,14 @@
+# 数据集配置示例：把 path 改成你自己的数据集目录
+# 目录结构：
+#   datasets/sensor/images/train/*.jpg
+#   datasets/sensor/labels/train/*.txt
+#   datasets/sensor/images/val/*.jpg
+#   datasets/sensor/labels/val/*.txt
+
+path: datasets/sensor
+train: images/train
+val: images/val
+
+# 类别数由 names 自动推断，不用单独写 nc
+names:
+  0: sensor_id
